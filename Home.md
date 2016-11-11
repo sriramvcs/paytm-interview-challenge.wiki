@@ -50,3 +50,19 @@ This layered architecture works on the premise of separating concerns, so that a
 
 ##Technologies Used
 
+###Mysql datastore
+Using a relational datastore to store all our data.
+
+###Spring boot
+
+https://projects.spring.io/spring-boot/
+
+Spring boot is a turn key spring web framework that gives you all the bells and whistles of Spring 4 and it is extremely easy to get your application up and running. It also contains an embedded web server (tomcat by default), so I don't have to worry about deploying the application.
+
+###Thymeleaf
+http://www.thymeleaf.org/
+Thymeleaf is a server side templating engine akin to http://handlebarsjs.com/ or Jade (Pug) https://www.npmjs.com/package/pug
+
+###React
+I'm using react and react related libraries for the first time. Declarative UI development was fun, coming from JSP/JSF world and angularjs
+I also used, react-router and react-bootstrap for routing a CSS respectively. 
