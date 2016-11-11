@@ -64,5 +64,14 @@ http://www.thymeleaf.org/
 Thymeleaf is a server side templating engine akin to http://handlebarsjs.com/ or Jade (Pug) https://www.npmjs.com/package/pug
 
 ###React
+https://facebook.github.io/react/
 I'm using react and react related libraries for the first time. Declarative UI development was fun, coming from JSP/JSF world and angularjs
 I also used, react-router and react-bootstrap for routing a CSS respectively. 
+
+###Bower
+https://bower.io/
+Using bower to manage all frontend dependencies
+
+###Maven
+https://maven.apache.org/
+Using maven to manage all server side dependencies. In the future when, I would use maven-frontend-plugin to manage frontend dependencies as well.
