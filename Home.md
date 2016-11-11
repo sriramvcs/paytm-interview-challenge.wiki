@@ -66,7 +66,7 @@ Thymeleaf is a server side templating engine akin to http://handlebarsjs.com/ or
 ###React
 https://facebook.github.io/react/
 I'm using react and react related libraries for the first time. Declarative UI development was fun, coming from JSP/JSF world and angularjs
-I also used, react-router and react-bootstrap for routing a CSS respectively. 
+I also used, react-router and react-bootstrap for routing and CSS respectively. 
 
 ###Bower
 https://bower.io/
