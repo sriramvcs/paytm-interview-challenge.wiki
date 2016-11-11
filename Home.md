@@ -23,4 +23,19 @@ The employee can view the feedbacks assigned to him/her by the admin. The employ
 
 Employee and admin may very well be drawn from the same pool, but with varying privileges which allow them to perform a variety of actions. For the sack of simplicity, we look at them as two different actors in this system.
 
-   
+
+##Data Model Design
+
+From the above assumptions, it is clear than there are 3 entities:
+1. Employee
+2. Reviews
+3. Feedbacks
+ In this system and all the paths/actions in the workflows illustrated above deal with the relationship between the entities. The ER diagram below explains the types of relationships between the 3 entities.
+
+![](https://github.com/sriramvcs/paytm-interview-challenge/blob/master/img/paytm_er_diagram.png)
+
+The employee entity has a 1 to many relationship with reviews, which means that 1 employee can be associated with many reviews and the employee entity shares a similar 1 to many relationship with the feedbacks as well. Also, 1 review can have feedbacks from several reviewers, hence the review-feedback is also a 1 to many relationship.
+
+## Software design
+
+In this section we talk the software design and interaction with the data store. The diagram below is snapshot of the software design.
