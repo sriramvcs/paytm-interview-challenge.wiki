@@ -7,4 +7,8 @@ In this project I have attempted to create a workflow for to manage performance 
 
 The actions that the admin can perform is illustrated in the diagram below.
 
-   
+
+
+![](https://github.com/sriramvcs/paytm-interview-challenge/blob/master/img/admin.png)
+
+The admin has the ability to Create/Read/Update and delete employees and also can assign reviews 
