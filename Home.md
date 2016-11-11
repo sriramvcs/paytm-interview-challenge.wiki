@@ -74,4 +74,4 @@ Using bower to manage all frontend dependencies
 
 ###Maven
 https://maven.apache.org/
-Using maven to manage all server side dependencies. In the future when, I would use maven-frontend-plugin to manage frontend dependencies as well.
+Using maven to manage all server side dependencies. In the future I would use maven-frontend-plugin to manage frontend dependencies using macen instead of using a separate dependency manager for frontend.
