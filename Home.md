@@ -39,3 +39,14 @@ The employee entity has a 1 to many relationship with reviews, which means that 
 ## Software design
 
 In this section we talk the software design and interaction with the data store. The diagram below is snapshot of the software design.
+
+![](https://github.com/sriramvcs/paytm-interview-challenge/blob/master/img/Package%20Diagram.png)
+
+1. The datastore contains all the employees,reviews and feedback data. The DAO layer is the data access object layer whose principle job is to provide access to data stored in the DB. The various services query the DAO layer for data. 
+2. The services layer, contains all the business logic pertaining to this application. It is disconnected from the DAO and the controllers.
+3. The controllers handle all the incoming requests for data and rout them to the specific services.
+
+This layered architecture works on the premise of separating concerns, so that adding/removing new features is easy. Design/code change will also be easy if similar items are grouped together. It may look verbose at first, but when this application becomes larger and when the number of developers increase, this design will serve as a good foundation for adding new features independently and quickly without too much code churn.
+
+##Technologies Used
+
